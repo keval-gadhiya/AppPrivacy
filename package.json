@@ -1,13 +1,14 @@
 {
-  "name": "decisionjournal-privacy",
+  "name": "save-later-site",
   "version": "1.0.0",
   "private": true,
-  "description": "Privacy policy hub for the 30 Apps in 30 Days challenge.",
+  "description": "Privacy and support website for the Save Later iOS app.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "typecheck": "tsc --noEmit",
     "serve": "npx serve out"
   },
   "dependencies": {

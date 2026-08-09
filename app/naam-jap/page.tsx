@@ -52,7 +52,7 @@ export default function NaamJapHubPage() {
           <p className="text-[0.78rem] font-semibold uppercase tracking-[0.2em] text-ink-muted">
             Naam Jap
           </p>
-          <h1 className="mt-4 font-serif text-[2.9rem] leading-[1.02] tracking-tighter2 text-ink sm:text-[3.75rem]">
+          <h1 className="mt-4 font-display text-[2.9rem] leading-[1.02] tracking-tighter2 text-ink sm:text-[3.75rem]">
             Privacy &amp; Support
           </h1>
           <p className="mt-5 max-w-xl text-[1.05rem] leading-relaxed text-ink-body sm:text-[1.1rem]">

@@ -20,7 +20,7 @@ function PolicySection({
     >
       <div className="flex items-baseline gap-4">
         <span
-          className="font-serif text-lg leading-none text-ink-faint tabular-nums"
+          className="font-display text-lg leading-none text-ink-faint tabular-nums"
           aria-hidden="true"
         >
           {number}
@@ -84,7 +84,7 @@ export function PrivacyTemplate({
           <p className="text-[0.78rem] font-semibold uppercase tracking-[0.2em] text-ink-muted">
             Privacy Policy
           </p>
-          <h1 className="mt-4 font-serif text-[2.9rem] leading-[1.02] tracking-tighter2 text-ink sm:text-[3.75rem]">
+          <h1 className="mt-4 font-display text-[2.9rem] leading-[1.02] tracking-tighter2 text-ink sm:text-[3.75rem]">
             {title}
           </h1>
           <p className="mt-5 text-[0.95rem] text-ink-muted">
@@ -126,7 +126,7 @@ export function PrivacyTemplate({
         >
           <div className="flex items-baseline gap-4">
             <span
-              className="font-serif text-lg leading-none text-ink-faint tabular-nums"
+              className="font-display text-lg leading-none text-ink-faint tabular-nums"
               aria-hidden="true"
             >
               {contactNumber}
@@ -182,7 +182,7 @@ export function PrivacyTemplate({
           </p>
           <p className="mt-2 text-sm">
             <Link
-              href="/"
+              href="/policies/"
               className="text-ink-muted underline decoration-line-strong underline-offset-4 transition-colors hover:text-ink hover:decoration-ink"
             >
               View all privacy policies

@@ -16,14 +16,16 @@
     html {
       scroll-behavior: auto;
     }
-    .animate-fade-in {
+
+    .animate-fade-in,
+    .animate-rise {
       animation: none !important;
     }
   }
 
   body {
     @apply bg-paper text-ink-body antialiased;
-    font-feature-settings: "cv02", "cv03", "cv04";
+    font-feature-settings: "ss01", "cv02", "cv03", "cv04";
     text-rendering: optimizeLegibility;
   }
 
@@ -31,16 +33,21 @@
     @apply bg-ink text-paper;
   }
 
-  /* Anchored sections clear a little breathing room from the top. */
   [id] {
     scroll-margin-top: 5rem;
   }
 
-  h1 {
+  h1,
+  h2,
+  h3 {
     text-wrap: balance;
   }
 
   p {
     text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: none;
   }
 }

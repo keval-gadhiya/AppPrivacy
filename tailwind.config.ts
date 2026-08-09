@@ -9,37 +9,51 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Monochrome ramp on a white page. All values below #767676 clear
-        // WCAG AA (4.5:1) on white, so any of them is safe for body text.
         ink: {
-          DEFAULT: "#111111",
-          body: "#2b2b2b",
-          muted: "#5c5c5c",
-          faint: "#6f6f6f",
+          DEFAULT: "#1C1C1E",
+          body: "#3A3A3C",
+          muted: "#6C6C70",
+          faint: "#8E8E93",
         },
-        line: "#e9e9e9",
-        "line-strong": "#dcdcdc",
-        paper: "#ffffff",
+        line: "#E5E5EA",
+        "line-strong": "#D1D1D6",
+        paper: "#FFFFFF",
+        surface: "#F2F2F7",
+        accent: {
+          DEFAULT: "#2F6FED",
+          soft: "#EAF1FF",
+          muted: "#C5D7FA",
+        },
       },
       fontFamily: {
-        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
-        serif: ["var(--font-serif)", "Georgia", "serif"],
+        sans: ["var(--font-sans)", "ui-sans-serif", "sans-serif"],
+        display: ["var(--font-display)", "ui-serif", "Georgia", "serif"],
       },
       maxWidth: {
-        reading: "44rem",
+        reading: "42rem",
+        content: "68rem",
       },
       letterSpacing: {
         tightish: "-0.02em",
         tighter2: "-0.035em",
       },
+      borderRadius: {
+        xl: "14px",
+        "2xl": "18px",
+      },
       keyframes: {
         "fade-in": {
-          from: { opacity: "0", transform: "translateY(8px)" },
+          from: { opacity: "0" },
+          to: { opacity: "1" },
+        },
+        rise: {
+          from: { opacity: "0", transform: "translateY(10px)" },
           to: { opacity: "1", transform: "translateY(0)" },
         },
       },
       animation: {
-        "fade-in": "fade-in 0.6s cubic-bezier(0.22,1,0.36,1) both",
+        "fade-in": "fade-in 0.5s ease both",
+        rise: "rise 0.65s cubic-bezier(0.22,1,0.36,1) both",
       },
     },
   },
