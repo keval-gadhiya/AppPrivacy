@@ -416,6 +416,83 @@ export const apps: AppEntry[] = [
     ],
     relatedLinks: [{ label: "Support", href: "/support/remain/" }],
   }),
+
+  // macOS — MacDangles
+  definePrivacy({
+    slug: "macdangles",
+    name: "MacDangles",
+    tagline: "A little luck for your Mac",
+    lastUpdated: "2026-08-19",
+    contactEmail: "kevalgadhiya2011@gmail.com",
+    description:
+      "MacDangles hangs a lucky charm from the top of your Mac screen — completely offline, with no account and no tracking.",
+    introduction: [
+      "MacDangles is a tiny macOS menu-bar app that hangs a lucky charm from the top of your screen. The charm swings with gentle physics, and you can drag it, flick it, or hide it whenever you like.",
+      "MacDangles does not require an account or login. It works entirely offline. We do not operate servers, and we do not collect your personal information.",
+      "This Privacy Policy explains how MacDangles handles your information.",
+    ],
+    privacySummary: [
+      "Settings stored locally",
+      "No account required",
+      "No login",
+      "No cloud sync",
+      "No analytics",
+      "No advertising",
+      "No tracking",
+      "Works fully offline",
+    ],
+    informationWeCollect: {
+      paragraphs: [
+        "MacDangles does not collect any personal information.",
+        "Everything the app uses — your chosen charm, its size, rope length, position, and any custom charm image you add — remains stored only on your Mac.",
+      ],
+    },
+    howDataIsStored: {
+      paragraphs: [
+        "All settings are stored locally using on-device storage, and any custom charm image you import is copied into the app's own sandbox container on your Mac.",
+        "MacDangles works entirely offline. There is no cloud sync and no remote server operated by us. No information is transmitted to external servers.",
+        "If you enable system backups (such as iCloud Backup), the app's local data may be included in those encrypted backups, which are governed by Apple's privacy policies. Deleting the app removes its data from your Mac.",
+      ],
+    },
+    thirdPartyServices: {
+      paragraphs: [
+        "MacDangles does not share data with third parties. The app does not use:",
+      ],
+      bullets: [
+        "Analytics SDKs",
+        "Advertising SDKs",
+        "Tracking or attribution tools",
+        "Authentication services",
+        "Cloud databases",
+        "Any network services",
+      ],
+    },
+    extraSections: [
+      {
+        id: "permissions",
+        heading: "Permissions",
+        paragraphs: [
+          "MacDangles does not request sensitive permissions. It only reads an image file you explicitly choose when adding a custom charm, and that file is copied locally. Specifically:",
+        ],
+        bullets: [
+          "Camera — No",
+          "Photos — No",
+          "Location — No",
+          "Contacts — No",
+          "Microphone — No",
+          "Network — No",
+          "Tracking — No",
+        ],
+      },
+      {
+        id: "data-deletion",
+        heading: "Data Deletion",
+        paragraphs: [
+          "Deleting the application removes all locally stored data from your Mac.",
+        ],
+      },
+    ],
+  }),
 ];
 
 /* ── Derived lookups (do not edit) ───────────────────────────────────────── */
